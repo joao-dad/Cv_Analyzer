@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./src/style/main.css">
+    <title>CV Analyzer</title>
+</head>
+<body>
+  <main>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="logo">CV Analyzer</div>
+
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="#">Sobre</a>
+    </nav>
+
+    <!--<div class="auth">
+        <button class="btn-outline">Entrar</button>
+      <button class="btn-primary">Registar</button>
+    </div>-->
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h1>Analise seu currículo com IA</h1>
+    <p>Analise e otimize seu currículo com inteligência artificial. Aumente suas chances de conseguir um emprego</p>
+
+  <div class="upload-box">
+
+  <!-- LADO ESQUERDO (UPLOAD) -->
+  <div class="upload-left" id="dropZone">
+
+    <input type="file" id="fileInput" hidden>
+
+    <div class="upload-content">
+      <div class="upload-icon">📄</div>
+      <p id="dropText">Arraste o CV ou clique</p>
+      <small id="fileInfo">PDF ou DOCX</small>
+    </div>
+
+    <div class="progress-bar">
+      <div class="progress" id="progress"></div>
+    </div>
+
+  </div>
+
+  <!-- LADO DIREITO (DESCRIÇÃO) -->
+  <div class="upload-right">
+
+    <textarea 
+      id="jobDesc"
+      placeholder="Cole a descrição da vaga aqui..."
+    ></textarea>
+
+    <button class="analyze-btn" id="analyzeBtn" type="button">Verificar CV</button>
+
+  </div>
+
+</div>
+
+
+
+  <!-- FEATURES -->
+  <section class="features">
+
+    <div class="feature">
+      <h3>Rápido</h3>
+      <p>Análise em segundos com IA</p>
+    </div>
+
+    <div class="feature">
+      <h3>Compatível com ATS</h3>
+      <p>Otimize seu CV para sistemas de recrutamento</p>
+    </div>
+
+    <div class="feature">
+      <h3>Fácil de usar</h3>
+      <p>Interface simples e moderna</p>
+    </div>
+
+  </section>
+
+</main>
+
+  <footer class="footer">
+
+  <div class="footer-container">
+
+    <!--  <div class="footer-col">
+      <img src="#" alt="Logo">
+    </div>-->
+
+    <!-- LINKS -->
+    <div class="footer-col">
+      <h4>Produto</h4>
+      <ul>
+        <li><a href="#">Início</a></li>
+        <li><a href="#">Como funciona</a></li>
+        <li><a href="#">Sobre</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Empresa</h4>
+      <ul>
+        <li><a href="#">Sobre</a></li>
+        <li><a href="#">Contacto</a></li>
+        <li><a href="#">Privacidade</a></li>
+      </ul>
+    </div>
+
+    <!-- SOCIAL -->
+    <div class="footer-col">
+      <h4>Redes</h4>
+      <ul>
+        <li><a href="#">LinkedIn</a></li>
+        <li><a href="#">GitHub</a></li>
+        <li><a href="#">YouTube</a></li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 CV Analyzer. Todos os direitos reservados.</p>
+  </div>
+
+</footer>
+
+  <script src="./src/script/main.js"></script>
+</body>
+</html>

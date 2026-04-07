@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <title>Resultado da Análise</title>
+  <link rel="stylesheet" href="./src/style/result.css">
+</head>
+
+<body>
+  <main>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="logo">CV Analyzer</div>
+
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="#">Sobre</a>
+    </nav>
+
+    <!-- <div class="auth">
+       <button class="btn-outline">Entrar</button>
+      <button class="btn-primary">Registar</button>
+    </div>-->
+  </header>
+
+  <!-- RESULTADO -->
+  <section class="result-page">
+
+    <!-- SCORE -->
+    <div class="score-card">
+      <h2>Compatibilidade com a vaga</h2>
+      <div class="score" id="score">0%</div>
+
+      <div class="score-bar">
+        <div class="score-fill" id="scoreFill"></div>
+      </div>
+    </div>
+
+    <!-- GRID -->
+    <div class="result-grid">
+
+      <!-- KEYWORDS -->
+      <div class="result-block">
+        <h3>Palavras-chave faltando</h3>
+        <div id="keywords" class="badges"></div>
+      </div>
+
+      <!-- SUGESTÕES -->
+      <div class="result-block">
+        <h3>Sugestões de melhoria</h3>
+        <ul id="suggestions"></ul>
+      </div>
+
+      <!-- FEEDBACK -->
+      <div class="result-block full">
+        <h3>Feedback geral</h3>
+        <p id="feedback"></p>
+      </div>
+
+    </div>
+
+  </section>
+
+</main>
+
+  <footer class="footer">
+
+  <div class="footer-container">
+
+    <!--  <div class="footer-col">
+      <img src="#" alt="Logo">
+    </div>-->
+
+    <!-- LINKS -->
+    <div class="footer-col">
+      <h4>Produto</h4>
+      <ul>
+        <li><a href="#">Início</a></li>
+        <li><a href="#">Como funciona</a></li>
+        <li><a href="#">Sobre</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Empresa</h4>
+      <ul>
+        <li><a href="#">Sobre</a></li>
+        <li><a href="#">Contacto</a></li>
+        <li><a href="#">Privacidade</a></li>
+      </ul>
+    </div>
+
+    <!-- SOCIAL -->
+    <div class="footer-col">
+      <h4>Redes</h4>
+      <ul>
+        <li><a href="#">LinkedIn</a></li>
+        <li><a href="#">GitHub</a></li>
+        <li><a href="#">YouTube</a></li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 CV Analyzer. Todos os direitos reservados.</p>
+  </div>
+
+</footer>
+
+  <script src="./src/script/result.js"></script>
+
+</body>
+</html>
